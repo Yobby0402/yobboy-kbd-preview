@@ -64,14 +64,6 @@
     ]
   },
   {
-    "package": "@noble/hashes",
-    "version": "2.4.0",
-    "license": "MIT",
-    "notices": [
-      "LICENSE"
-    ]
-  },
-  {
     "package": "@xmldom/xmldom",
     "version": "0.9.12",
     "license": "MIT",

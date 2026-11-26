@@ -2,7 +2,9 @@
 
 Temporary public preview of Yobboy Studio.
 
-Website: https://kbd.deeprock.ren/
+Website: https://ohmykbd.com/
+
+Start a custom design from the homepage, or open the keyboard configuration tool at https://ohmykbd.com/?tool=keyboard-config.
 
 This repository contains only reviewed, compiled website assets and third-party
 license notices. It does not contain the private development repository,
